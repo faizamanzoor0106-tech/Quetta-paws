@@ -1,0 +1,33 @@
+:root{--forest:#245C43;--dark:#1C4834;--sage:#DCE9DD;--cream:#FAF7F0;--beige:#EDE4D6;--ink:#252B27}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin-bottom:.6rem}
+h1{font-size:clamp(2rem,5vw,3.2rem)}
+img{max-width:100%;display:block}
+a{color:var(--forest)}
+header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--beige);display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:.8rem 5%}
+.logo{font:700 1.3rem Fraunces,serif;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:1rem}
+nav a{text-decoration:none;color:var(--ink)}
+nav a.active{color:var(--forest);font-weight:700}
+#menu{display:none;background:none;border:0;font-size:1.5rem}
+section{padding:3rem 5%;max-width:1200px;margin:auto}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.hero img,.story img{border-radius:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem;margin-top:1.2rem}
+.card{background:#fff;border:1px solid var(--beige);border-radius:16px;overflow:hidden;padding:1.2rem}
+.card>img{width:calc(100% + 2.4rem);max-width:none;margin:-1.2rem -1.2rem 1rem;aspect-ratio:4/3;object-fit:cover}
+.btn{display:inline-block;background:var(--forest);color:#fff;border:0;border-radius:99px;padding:.65rem 1.4rem;font:inherit;text-decoration:none;cursor:pointer;margin:.6rem .4rem 0 0}
+.btn:hover{background:var(--dark)}
+.btn.alt{background:var(--sage);color:var(--dark)}
+.note{background:var(--sage);border-radius:12px;padding:1rem;margin:1rem 0}
+form{display:grid;gap:.9rem;max-width:640px;margin-top:1rem}
+label{display:grid;gap:.3rem;font-weight:500}
+input,select,textarea{font:inherit;padding:.65rem;border:1px solid #cbbfae;border-radius:10px;background:#fff;width:100%}
+.filters{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.filters>*{width:auto}
+details{background:#fff;border-radius:12px;padding:1rem;margin-top:.7rem}
+footer{background:var(--dark);color:#fff;padding:2rem 5%;text-align:center}
+footer a{color:var(--sage)}
+:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+@media(max-width:860px){#menu{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}.hero{grid-template-columns:1fr}}
